@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>MindMate Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+  <div class="dashboard-page">
+    <header class="dash-header">
+      <img src="{{ url_for('static', filename='logo.png') }}" class="logo">
+      <h2>MindMate Dashboard</h2>
+    </header>
+
+    <section>
+      <div id="mood-chart"></div>
+      <div id="badges">
+        <h3>Badges</h3>
+        <div class="badge">Calm Mind 🧘</div>
+        <div class="badge">Positive Streak 🌞</div>
+        <div class="badge">Motivator 💬</div>
+      </div>
+    </section>
+
+    <p><a href="/chat">Back to Chat</a></p>
+  </div>
+
+<script>
+fetch('/api/mood_summary').then(r=>r.json()).then(data=>{
+  const labels = Object.keys(data);
+  const values = labels.map(k=>data[k]);
+  var trace=[{x:labels,y:values,type:'bar'}];
+  Plotly.newPlot('mood-chart', trace, {title:'Mood Summary'});
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+/* static/style.css - trimmed for clarity */
+*{box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Inter,system-ui,Arial;margin:0;padding:0}
+.page{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+.chat-window{width:820px;max-width:calc(100% - 40px);height:88vh;background:#0b0b0b;border-radius:12px;display:flex;flex-direction:column;overflow:hidden;border:1px solid #222}
+.chat-header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #141414}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:44px;height:44px;border-radius:8px;object-fit:cover}
+.brand-text .title{font-weight:700;font-size:18px}
+.brand-text .subtitle{font-size:12px;color:#9aa0a6}
+.controls button{background:#111;color:#fff;padding:8px;border-radius:6px;border:1px solid #222;cursor:pointer}
+.emotion-aura{height:6px;background:linear-gradient(90deg,#0000,#0000);transition:background 400ms ease}
+.chat-box{flex:1;padding:18px;overflow-y:auto;display:flex;flex-direction:column;gap:12px}
+.message{max-width:78%;padding:12px 14px;border-radius:10px;animation:fadeIn 200ms ease;line-height:1.4}
+.message.bot{background:#151515;color:#eaeaea;align-self:flex-start}
+.message.user{background:#0078ff;color:#fff;align-self:flex-end;text-align:right}
+.chat-input{display:flex;gap:12px;padding:14px;border-top:1px solid #141414;align-items:flex-end}
+textarea#user-input{flex:1;min-height:48px;max-height:140px;resize:none;padding:12px;border-radius:8px;background:#0f0f0f;color:#fff;border:1px solid #222}
+.input-controls{display:flex;gap:8px}
+.icon-btn{width:44px;height:44px;border-radius:8px;background:#111;display:flex;align-items:center;justify-content:center;border:1px solid #222;cursor:pointer}
+.icon-btn img{width:20px;height:20px;filter:invert(100%)}
+.calm-overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:100}
+.calm-box{background:#0b0b0b;padding:28px;border-radius:12px;border:1px solid #222;text-align:center;width:320px}
+.breath-circle{width:120px;height:120px;border-radius:50%;margin:18px auto;background:radial-gradient(circle at 50% 30%, rgba(0,120,255,0.15), rgba(0,0,0,0.0));animation:breathe 4s infinite;box-shadow:0 0 20px rgba(0,120,255,0.3)}
+@keyframes breathe{0%{transform:scale(0.7);opacity:0.7}50%{transform:scale(1);opacity:1}100%{transform:scale(0.7);opacity:0.7}}
+.hidden{display:none}
+.login-page{display:flex;align-items:center;justify-content:center;min-height:100vh}
+.login-card{background:#0b0b0b;padding:28px;border-radius:12px;border:1px solid #222;text-align:center;width:360px}
+.login-card .logo{width:68px;height:68px;margin:0 auto 12px;display:block}
+button.primary{background:#0a84ff;color:white;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+.logo {
+  width: 50px;
+  height: 50px;
+  filter: drop-shadow(0 0 10px rgba(0,120,255,0.6));
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 15px rgba(0,160,255,0.8));
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>MindMate Chat</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='bg-animation.css') }}">
+</head>
+<body>
+  <div class="chat-header">
+  <div class="brand">
+    <img src="{{ url_for('static', filename='logo.svg') }}" class="logo" alt="MindMate">
+    <div class="brand-text">
+      <div class="title">MindMate</div>
+      <div class="subtitle">Emotion-Aware Student Companion</div>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="chat-window">
+      <div class="chat-header">
+        <div class="brand">
+          <img src="{{ url_for('static', filename='logo.png') }}" class="logo" alt="MindMate">
+          <div class="brand-text">
+            <div class="title">MindMate</div>
+            <div class="subtitle">Emotion-Aware Student Companion</div>
+          </div>
+        </div>
+        <div class="controls">
+          <button id="dashboard-btn" title="Mood Dashboard">📊</button>
+          <button id="journal-btn" title="Journal">📝</button>
+        </div>
+      </div>
+
+      <div id="emotion-aura" class="emotion-aura"></div>
+
+      <div id="chat-box" class="chat-box">
+        <div class="message bot">👋 Hey! I'm MindMate — how are you feeling today?</div>
+      </div>
+
+      <div class="chat-input">
+        <textarea id="user-input" placeholder="Type your message..."></textarea>
+        <div class="input-controls">
+          <button id="mic-btn" class="icon-btn"><img src="{{ url_for('static', filename='mic.svg') }}"></button>
+          <button id="send-btn" class="icon-btn"><img src="{{ url_for('static', filename='send.svg') }}"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Calm overlay -->
+  <div id="calm-overlay" class="calm-overlay hidden">
+    <div class="calm-box">
+      <h3>Calm Mode</h3>
+      <p>Focus on your breathing...</p>
+      <div class="breath-circle"></div>
+      <button id="stop-calm">Stop</button>
+    </div>
+  </div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+flask
+python-dotenv
+transformers
+torch
+openai
+pandas
+plotly
+requests

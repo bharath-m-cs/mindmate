@@ -1,0 +1,134 @@
+[
+  {
+    "user": "Bharath",
+    "text": "ddgg",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ I'm here for you, ready to listen to whatever you'd like to share.",
+    "ts": 1762426534.9594479
+  },
+  {
+    "user": "Bharath",
+    "text": "hi i am angry",
+    "emotion": "anger",
+    "reply": "That sounds frustrating — do you want to vent or try a calming clip? ✨ I hear you, feeling angry is totally valid. I hope you can find some calm soon.",
+    "ts": 1762426551.807107
+  },
+  {
+    "user": "Bharath",
+    "text": "hello",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ Hello! I'm here to support you whenever you need.",
+    "ts": 1762426572.6896656
+  },
+  {
+    "user": "Bharath",
+    "text": "suggest me Spotify song",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ Sometimes a good song is just what you need to brighten the moment. 🎧 Opening a playlist for you.",
+    "ts": 1762426692.5948598
+  },
+  {
+    "user": "Bharath",
+    "text": "open Spotify playlist link",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ I can help with that! Please paste the Spotify playlist link here. 🎧 Opening a playlist for you.",
+    "ts": 1762426724.0382135
+  },
+  {
+    "user": "Bharath",
+    "text": "program in c to add 2 numbers",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ That's a fantastic task to start with! You're on your way to mastering C programming.",
+    "ts": 1762426798.9027662
+  },
+  {
+    "user": "Bharath",
+    "text": "ok give code",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ Sounds like you're ready to create something awesome! Keep that passion glowing.",
+    "ts": 1762426819.609498
+  },
+  {
+    "user": "Bharath",
+    "text": "https://open.spotify.com/playlist/0o75CT3jsj7QHJdVZ9QjDn?si=JDMIenttQU2giMQHylZ-ww&pi=qoK6E3V_TzSJ4 this is the link play the song",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ Thanks for sharing! I hope this playlist brings you some fantastic vibes as you listen. 🎧 Opening a playlist for you.",
+    "ts": 1762426866.5818589
+  },
+  {
+    "user": "Bharath",
+    "text": "anger",
+    "emotion": "anger",
+    "reply": "That sounds frustrating — do you want to vent or try a calming clip? ✨ It's okay to feel that anger. Take a moment, and remember your strength.",
+    "ts": 1762426926.6855326
+  },
+  {
+    "user": "Chirag",
+    "text": "hi",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ Hi there! I'm here and ready to listen whenever you'd like to share what's on your mind.",
+    "ts": 1762427384.7689633
+  },
+  {
+    "user": "Chirag",
+    "text": "i am angry",
+    "emotion": "anger",
+    "reply": "That sounds frustrating — do you want to vent or try a calming clip? ✨ Oh, anger can be such a heavy feeling. I'm here for you, and ready to listen if you'd like to talk.",
+    "ts": 1762427400.8566787
+  },
+  {
+    "user": "Chirag",
+    "text": "i am anxious",
+    "emotion": "fear",
+    "reply": "You’re brave for speaking up. Want a breathing tip or a quick plan? ✨ Oh, it sounds like you're feeling anxious, and I'm truly sorry you're experiencing that. Just know I'm here for you.",
+    "ts": 1762427426.0103807
+  },
+  {
+    "user": "Chirag",
+    "text": "give me spotify playlist",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ Finding the right playlist can really make a difference! What kind of music would help you feel your best right now? 🎧 Opening a playlist for you.",
+    "ts": 1762427538.9822938
+  },
+  {
+    "user": "Chirag",
+    "text": "hii",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ Hi there! It's good to connect. I'm here to listen and support you however I can today.",
+    "ts": 1762428635.8484616
+  },
+  {
+    "user": "Chirag",
+    "text": "i am feeling sad",
+    "emotion": "sadness",
+    "reply": "I’m listening — tell me more. ✨ Oh no, I'm truly sorry to hear you're feeling sad. It's completely valid to feel that way, and I'm right here with you.",
+    "ts": 1762428659.9093623
+  },
+  {
+    "user": "Chirag",
+    "text": "hello",
+    "emotion": "neutral",
+    "reply": "Thanks for sharing. Tell me more if you feel like it. ✨ Hi! I'm here for you. No pressure at all, but if anything's on your mind, I'm happy to listen.",
+    "ts": 1762431982.8900533
+  },
+  {
+    "user": "Chirag",
+    "text": "i am in the sad mood",
+    "emotion": "sadness",
+    "reply": "I’m listening — tell me more. ✨ Oh no, I'm so sorry to hear you're feeling sad right now. It's completely okay to feel that way, and I'm here for you.",
+    "ts": 1762432004.8127198
+  },
+  {
+    "text": "hi i am feeling anxious",
+    "emotion": "greeting",
+    "reply": "Hey there 👋 I’m MindMate — your friendly emotion companion! How are you feeling today?",
+    "ts": 1762434248.3507676
+  },
+  {
+    "text": "gffgf",
+    "emotion": "anger",
+    "reply": "That sounds frustrating. Try counting to 10 while breathing deeply.",
+    "ts": 1762435030.5692112,
+    "personality": "calm"
+  }
+]

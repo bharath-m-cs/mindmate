@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>MindMate - Journal</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="journal-page">
+    <h2>Daily Thoughts</h2>
+    <textarea id="thought-text" placeholder="Write something..."></textarea>
+    <button id="save-thought">Save Thought</button>
+    <div id="thoughts-list"></div>
+    <p><a href="/chat">Back to chat</a></p>
+  </div>
+
+<script>
+async function loadThoughts(){
+  const res = await fetch('/static/'); // we'll read data file via API later - for demo, keep simple
+}
+document.getElementById('save-thought').addEventListener('click', async ()=>{
+  const t=document.getElementById('thought-text').value.trim();
+  if(!t) return alert('Type something');
+  const res = await fetch('/api/save_thought',{method:'POST',headers:{'Content-Type':'application/json'}, body:JSON.stringify({text:t})});
+  const data = await res.json();
+  if(data.ok){ alert('Saved'); document.getElementById('thought-text').value=''; }
+});
+</script>
+</body>
+</html>

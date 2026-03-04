@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>MindMate — Login</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="login-page">
+  <div class="login-card">
+    <img src="{{ url_for('static', filename='logo.svg') }}" class="logo" alt="MindMate">
+    <h2>MindMate</h2>
+    <p>Your emotion-aware student companion</p>
+    <button id="googleSignIn" class="primary">Sign in with Google</button>
+    <p style="margin-top:12px;color:#9aa0a6;">You will be redirected to the chat after sign-in.</p>
+  </div>
+</body>
+
+<body class="login-page">
+  <div class="login-card">
+    <img src="{{ url_for('static', filename='logo.png') }}" class="logo" alt="MindMate">
+    <h2>MindMate</h2>
+    <p>Your emotion-aware student companion</p>
+
+    <input id="name-input" placeholder="Enter your display name (or press Continue as Guest)"/>
+    <div style="margin-top:12px;">
+      <button id="continue" class="primary">Continue</button>
+      <button id="guest" class="secondary">Continue as Guest</button>
+    </div>
+    <p style="color:#999;margin-top:10px;font-size:12px;">You can later sign in with Google (optional setup).</p>
+  </div>
+
+<script>
+  const cont=document.getElementById('continue');
+  const guest=document.getElementById('guest');
+  cont.onclick=()=>{
+    const v=document.getElementById('name-input').value.trim()||"Guest";
+    localStorage.setItem('mindmate_user', JSON.stringify({name:v}));
+    window.location = "/chat";
+  };
+  guest.onclick=()=>{
+    localStorage.setItem('mindmate_user', JSON.stringify({name:"Guest"}));
+    window.location="/chat";
+  };
+</script>
+</body>
+</html>

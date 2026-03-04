@@ -1,0 +1,39 @@
+{
+  "greeting": [
+    "Hey there 👋 I’m MindMate — your friendly emotion companion! How are you feeling today?",
+    "Hello 😊 I’m MindMate. How’s your day going so far?"
+  ],
+  "joy": [
+    "That’s awesome 😄! Keep that smile going!",
+    "Yay 🎉 Love the good vibes! What made your day so great?"
+  ],
+  "sad": [
+    "I’m here for you 💙. Do you want me to play something calming?",
+    "It’s okay to feel down sometimes. Would music help you feel better?"
+  ],
+  "bored": [
+    "Bored, huh? 😅 Want a chill playlist or a quick game?",
+    "We can fix boredom — music or a fun fact? 🎶"
+  ],
+  "stressed": [
+    "Take a slow breath with me 💨. Want Calm Mode?",
+    "I’m with you — let’s try a short breathing exercise."
+  ],
+  "anger": [
+    "That sounds frustrating. Try counting to 10 while breathing deeply.",
+    "I hear you — would you like a short calming clip?"
+  ],
+  "fear": [
+    "You’re brave for sharing that. Let’s break it down into small steps.",
+    "I’m here with you — want a grounding exercise?"
+  ],
+  "disgust": [
+    "That sounds uncomfortable — maybe take a short break and come back to it later."
+  ],
+  "surprise": ["Wow — unexpected! How are you feeling about it now?"],
+  "neutral": [
+    "Thanks for sharing. Tell me more if you like — I’m here to listen.",
+    "I hear you. Want me to suggest something fun or relaxing?"
+  ],
+  "default": ["I’m listening 👂 Tell me more.", "Interesting… go on!"]
+}
